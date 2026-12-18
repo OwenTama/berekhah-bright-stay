@@ -94,6 +94,9 @@ function setupPlanner(form) {
   const {checkin, checkout, guests, rooms} = form.elements;
   const fullForm = form.id === 'request';
   const estimate = form.querySelector('.estimate');
+  const chatOption = form.querySelector('#chat-option');
+  const chatLink = chatOption?.querySelector('a');
+  const hotelChat = chatLink?.href;
   const nightlyRate = 3500;
   const day = 86400000;
   const dateLabel = new Intl.DateTimeFormat('en-GB', {
@@ -151,6 +154,7 @@ function setupPlanner(form) {
     }
     const nights = (checkout.valueAsNumber - checkin.valueAsNumber) / day;
     const roomCount = rooms.valueAsNumber;
+    if (chatOption) chatOption.hidden = true;
     if (!(nights > 0) || !checkin.validity.valid || !checkout.validity.valid || !rooms.validity.valid) {
       estimate.textContent = money(nightlyRate) + ' per room per night';
       return;
@@ -160,12 +164,30 @@ function setupPlanner(form) {
     const breakdown = nights + (nights === 1 ? ' night' : ' nights') + ' × ' +
       roomCount + (roomCount === 1 ? ' room' : ' rooms') + ' × ' + money(nightlyRate);
     estimate.replaceChildren(breakdown, total);
+    if (!chatLink || !guests.validity.valid) return;
+
+    const arrival = dateLabel.format(checkin.valueAsDate);
+    const departure = dateLabel.format(checkout.valueAsDate);
+    const roomType = roomCount === 1 ? 'Standard Room' : 'Standard Rooms';
+    const party = guests.value + (guests.valueAsNumber === 1 ? ' guest' : ' guests');
+    const message = [
+      'Hello Berakhah Bright Stay,',
+      'Do you have ' + roomCount + ' ' + roomType + ' available for ' + party + '?',
+      'Check-in: ' + arrival,
+      'Check-out: ' + departure,
+      'Website estimate: ' + money(nights * roomCount * nightlyRate) + ', payable on arrival.',
+      'Please confirm availability and the total price. Thank you.'
+    ].join('\n');
+    chatLink.href = hotelChat + '?text=' + encodeURIComponent(message);
+    chatOption.hidden = false;
   }
   checkin.addEventListener('change', () => {
     if (checkout.value && checkout.value <= checkin.value) checkout.value = '';
     update();
   });
-  form.addEventListener('input', update);
+  for (const field of [checkin, checkout, guests, rooms]) {
+    field?.addEventListener('input', update);
+  }
   window.addEventListener('pageshow', update);
   form.addEventListener('submit', event => {
     update();
