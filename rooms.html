@@ -1,45 +1,56 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-    <title>Rooms – Berekhah Bright Stay</title>
-    <link rel="stylesheet" href="style.css">
-    <meta name="description" content="Explore our comfortable Standard Room at Berekhah Bright Stay in Kitui. Affordable luxury at KES 3,500 per night.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Standard Room | Berakhah Bright Stay</title>
+  <meta name="description" content="See the Standard Room at Berakhah Bright Stay in Kitui. KSh 3,500 per room per night, with free Wi-Fi, secure parking and 24-hour reception.">
+  <link rel="icon" href="sun.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/cormorant-garamond-400.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-<body>
-
-<header>
-    <h1>Our Rooms</h1>
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="rooms.html">Rooms</a>
-        <a href="book.html">Book Now</a>
-    </nav>
-</header>
-
-<section class="section fade-in">
-
-<h2>Standard Room</h2>
-
-<div class="room-gallery">
-    <img src="images/room1.jpg.jpeg" alt="Standard Room at Berekhah Bright Stay">
-    <img src="images/room2.jpg.jpeg" alt="Hotel Room Interior">
-    <img src="images/room3.jpg.jpeg" alt="Comfortable Hotel Room">
-</div>
-
-<p>
-    Our Standard Room offers a peaceful, clean, and comfortable environment
-    for guests looking for affordable luxury in Kitui.
-</p>
-
-<h3>Price: KES 3,500 per night</h3>
-
-
-</section>
-
-
-<footer>
-    <p>© 2026 Berekhah Bright Stay</p>
-</footer>
-
+<body class="rooms">
+  <header>
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Berakhah Bright Stay home">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 46" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M44.00 31.00L55.00 31.00M43.79 28.57L50.68 27.35M43.16 26.21L53.49 22.45M42.12 24.00L48.19 20.50M40.72 22.00L49.15 14.93M39.00 20.28L43.50 14.91M37.00 18.88L42.50 9.35M34.79 17.84L37.18 11.27M32.43 17.21L34.34 6.38M30.00 17.00L30.00 10.00M27.57 17.21L25.66 6.38M25.21 17.84L22.82 11.27M23.00 18.88L17.50 9.35M21.00 20.28L16.50 14.91M19.28 22.00L10.85 14.93M17.88 24.00L11.81 20.50M16.84 26.21L6.51 22.45M16.21 28.57L9.32 27.35M16.00 31.00L5.00 31.00"/><path d="M19 31a11 11 0 1 1 22 0ZM3 35h54M12 39h36M21 43h18"/></svg>
+        <span>Berakhah<small>Bright Stay</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg aria-hidden="true" class="icon menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h20M2 16h20"/></svg><svg aria-hidden="true" class="icon close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+      <nav id="nav" aria-label="Main"><a href="index.html">Home</a> <a href="rooms.html" aria-current="page">Rooms</a> <a href="index.html#gallery">Gallery</a> <a href="index.html#location">Location</a> <a href="book.html">Book Now</a></nav>
+      <a class="phone-link" href="tel:+254717279977"><svg aria-hidden="true" class="icon phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M6.4 3H4a2 2 0 0 0-2 2.3C3.2 14 10 20.8 18.7 22a2 2 0 0 0 2.3-2v-2.5a2 2 0 0 0-1.4-1.9l-3.1-.9a2 2 0 0 0-1.9.4l-1.4 1.4a16 16 0 0 1-5.7-5.7l1.4-1.4a2 2 0 0 0 .4-1.9l-1-3.1A2 2 0 0 0 6.4 3Z"/></svg><span>+254 717 279 977</span></a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="room-detail">
+      <div class="room-photos">
+        <a class="thumb" href="images/room2.jpg.jpeg" aria-label="Enlarge photo – Sunlight across the bed and patterned cushions"><img src="images/room2.jpg.jpeg" alt="Sunlight across the bed and patterned cushions" fetchpriority="high"><svg aria-hidden="true" class="icon expand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6M15 3h6v6M3 15v6h6m6 0h6v-6"/></svg></a>
+        <a class="thumb" href="images/room1.jpg.jpeg" aria-label="Enlarge photo – Standard Room with a golden wall and a large window"><img src="images/room1.jpg.jpeg" alt="Standard Room with a golden wall and a large window" loading="lazy"><svg aria-hidden="true" class="icon expand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6M15 3h6v6M3 15v6h6m6 0h6v-6"/></svg></a><a class="thumb" href="images/room3.jpg.jpeg" aria-label="Enlarge photo – Colourful woven accents on the bed"><img src="images/room3.jpg.jpeg" alt="Colourful woven accents on the bed" loading="lazy"><svg aria-hidden="true" class="icon expand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6M15 3h6v6M3 15v6h6m6 0h6v-6"/></svg></a><a class="thumb" href="images/WhatsApp%20Image%202026-01-03%20at%2012.12.22.jpeg" aria-label="Enlarge photo – Guest bathroom with a tiled shower area"><img src="images/WhatsApp%20Image%202026-01-03%20at%2012.12.22.jpeg" alt="Guest bathroom with a tiled shower area" loading="lazy"><svg aria-hidden="true" class="icon expand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9V3h6M15 3h6v6M3 15v6h6m6 0h6v-6"/></svg></a>
+      </div>
+      <div>
+        <p class="eyebrow">Kitui, Kenya</p>
+        <h1>Standard Room</h1>
+        <p>Soft white bedding, warm colours and patterned cushions give each room its own character. Draw the curtains for a quiet evening or let in the morning sun.</p>
+        <ul class="amenities" aria-label="Hotel amenities"><li><svg aria-hidden="true" class="icon wifi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0m-11 4a6 6 0 0 1 8 0"/><circle cx="12" cy="19" r="1"/></svg>Free Wi-Fi</li><li><svg aria-hidden="true" class="icon parking" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m4 10 2-5h12l2 5m-16 7v3H2V10h20v10h-2v-3ZM4 17h16M5 13.5h2m10 0h2"/></svg>Secure parking</li><li><svg aria-hidden="true" class="icon desk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 19h20M4 16h16a8 8 0 0 0-16 0ZM12 8V5m-2 0h4M7 13l1-1"/></svg>24/7 reception</li><li><svg aria-hidden="true" class="icon service" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 17h20M4 17a8 8 0 0 1 16 0M12 9V7M5 20h14M8 6l-1-2m9 2 1-2"/></svg>Room service</li></ul>
+        <p class="rate"><strong>KSh 3,500</strong> per room per night</p>
+        <a href="book.html" class="primary">Book Your Stay</a>
+      </div>
+    </section>
+  </main>
+  <dialog aria-label="Hotel photographs">
+    <button type="button" class="circle dismiss" aria-label="Close gallery"><svg aria-hidden="true" class="icon close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+    <button type="button" class="circle prev" aria-label="Previous photo"><svg aria-hidden="true" class="icon left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></button>
+      <button type="button" class="circle next" aria-label="Next photo"><svg aria-hidden="true" class="icon right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></button>
+    <figure><img alt=""><figcaption aria-live="polite"></figcaption></figure>
+  </dialog>
+  <footer>
+    <a class="brand" href="index.html" aria-label="Berakhah Bright Stay home">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 46" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M44.00 31.00L55.00 31.00M43.79 28.57L50.68 27.35M43.16 26.21L53.49 22.45M42.12 24.00L48.19 20.50M40.72 22.00L49.15 14.93M39.00 20.28L43.50 14.91M37.00 18.88L42.50 9.35M34.79 17.84L37.18 11.27M32.43 17.21L34.34 6.38M30.00 17.00L30.00 10.00M27.57 17.21L25.66 6.38M25.21 17.84L22.82 11.27M23.00 18.88L17.50 9.35M21.00 20.28L16.50 14.91M19.28 22.00L10.85 14.93M17.88 24.00L11.81 20.50M16.84 26.21L6.51 22.45M16.21 28.57L9.32 27.35M16.00 31.00L5.00 31.00"/><path d="M19 31a11 11 0 1 1 22 0ZM3 35h54M12 39h36M21 43h18"/></svg>
+        <span>Berakhah<small>Bright Stay</small></span>
+      </a>
+    <div><a href="rooms.html">Rooms</a><a href="index.html#gallery">Gallery</a><a href="book.html">Book Your Stay</a></div>
+    <small>© 2026 Berakhah Bright Stay · Kitui, Kenya</small>
+  </footer>
 </body>
 </html>
